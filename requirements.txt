@@ -1,0 +1,8 @@
+#generate requirements.txt file for this workspace
+fastapi
+uvicorn
+scikit-learn
+pandas
+numpy
+requests
+streamlit
